@@ -53,7 +53,7 @@ O projeto segue a estrutura padrão do Android Studio, com destaque para os segu
 
 ## 👨‍💻 Desenvolvedor
 
-**Richard Esley Silva Oliveira**
+**Richard Oliveira**
 
 * **Portfólio Profissional:** https://certificates-richard-oliveira.vercel.app
 * **GitHub:** https://github.com/RDEsley
